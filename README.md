@@ -1,8 +1,8 @@
-<p align="center"><a href="https://www.ytmp3.fr"><img src="banniere.png" alt="YTMP3, convertisseur YouTube MP3 gratuit pour Windows" width="100%"></a></p>
+<p align="center"><a href="https://www.ytmp3.fr"><img src="banniere-ytmp3.png" alt="YTMP3 : musiques en MP3 et vidéos en MP4 4K sur Windows, gratuit ou VIP" width="100%"></a></p>
 
-<h1 align="center">YTMP3 : convertisseur YouTube MP3 pour Windows</h1>
+<h1 align="center">YTMP3 : YouTube en MP3 et en MP4 pour Windows</h1>
 
-<p align="center">Téléchargez vos musiques YouTube, Spotify et SoundCloud en MP3 jusqu'à 320 kbps.<br>En français, sans publicité et sans inscription. Gratuit, ou illimité avec une licence VIP.</p>
+<p align="center">Téléchargez vos musiques YouTube, Spotify et SoundCloud en MP3 jusqu'à 320 kbps, vos playlists entières et vos vidéos en MP4 jusqu'à la 4K.<br>En français, sans publicité et sans inscription. Gratuit, ou illimité avec une licence VIP.</p>
 
 <p align="center">
 <img alt="Windows 10 et 11" src="https://img.shields.io/badge/Windows-10%20et%2011-7c3aed?style=for-the-badge&labelColor=1e1b4b">
